@@ -8,7 +8,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-Ibrahim404--cyber-24292f?style=flat-square&logo=github)](https://github.com/Ibrahim404-cyber)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ibrahim--kholil420-0a66c2?style=flat-square&logo=linkedin)](https://linkedin.com/in/ibrahim-kholil420)
 [![Twitter](https://img.shields.io/badge/Twitter-ibrahimkholil_0-1da1f2?style=flat-square&logo=twitter)](https://twitter.com/ibrahimkholil_0)
-[![Email](https://img.shields.io/badge/Email-ibrahimkolil777@gmail.com-c0392b?style=flat-square&logo=gmail)](mailto:ibrahimkolil777@gmail.com)
+[![Email](https://img.shields.io/badge/Email-ibrahimkolil8080@gmail.com-c0392b?style=flat-square&logo=gmail)](mailto:ibrahimkolil8080@gmail.com)
 
 </div>
 
@@ -27,7 +27,7 @@ Most of my work sits at the intersection of **networking & security** and **prod
 🌱 Learning      Supabase, system design, deeper Android internals
 🛠️ Tooling      Git · GitHub Actions · Gradle · Docker · APKTool · JADX · Radare2
 💬 Ask me about  Android, networking, and reverse engineering
-📫 Reach me at  ibrahimkolil777@gmail.com
+📫 Reach me at  ibrahimkolil8080@gmail.com
 📍 Based in      Dohazari, Cox's Bazar, Bangladesh
 ```
 
